@@ -6,4 +6,4 @@
 
 🧪 With a background in physics, I'm especially interested in **problem-solving, systems thinking, data, and finding structure hidden inside complex problems.**
 
-🌱 Currently building projects, expanding my data engineering toolkit, and turning ideas into working systems — one pipeline and one debugging session at a time.
+🌱 Building projects, expanding my data engineering toolkit, and turning ideas into working systems, one pipeline at a time.
